@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'SamsungBold';
+    src: url(.//SamsungSans-Bold.ttf);
+}
+
+@font-face {
+    font-family: 'SamsungThin';
+    src: url(.//SamsungSans-Thin.ttf);
+}
+
+@font-face {
+    font-family: 'SamsungRegular';
+    src: url(.//SamsungSans-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'SamsungLight';
+    src: url(./SamsungSans-Light.ttf);
+}
+
+@font-face {
+    font-family: 'SamsungMedium';
+    src: url(.//SamsungSans-Medium.ttf);
+}
